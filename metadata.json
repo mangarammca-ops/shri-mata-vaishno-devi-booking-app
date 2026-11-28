@@ -1,0 +1,6 @@
+{
+  "name": "Mata Vaishno Devi Stay Booking",
+  "description": "Pilgrim accommodation booking app for Shri Mata Vaishno Devi Shrine, Katra, Jammu & Kashmir",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
